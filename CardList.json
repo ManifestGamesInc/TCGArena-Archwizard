@@ -1,0 +1,18 @@
+{
+  "Fire_001": {
+    "id": "Fire_001",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Fireball",
+        "type": false,
+        "cost": "1",
+        "image": "https://manifestgamesinc.github.io/TCGArena-Archwizard/Images/Fire_card1.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Fireball",
+    "type": false,
+    "cost": 0
+  }
+}
